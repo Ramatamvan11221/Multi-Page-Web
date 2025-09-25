@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIODATA SISWA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            background-color: #cce0ac;
+            color: #1f2d09;
+            font-family: "Poppins";
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+          font-family: "poppins";
+          scroll-behavior: smooth;
+        }
+
+        ::-webkit-scrollbar {
+          width: 0rem;
+        }
+
+        :root {
+            --primaryTextColor: #232e35; 
+            --randomcolor: rgb(34, 145, 0);
+        }
+
+        body {
+            font-family: "Poppins";
+            background: url(forest\ \(2\).png) no-repeat; 
+            background-size: cover;
+            z-index: -1; 
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .main-container {
+            top: 0;
+            width: 100%;
+            position: fixed;
+            background-color: rgba(0, 0, 0, 0.6);
+            z-index: 999;
+            background: transparent;
+            transform: translateY(-100%);
+        }
+
+        .main-container.show {
+            transform: translateY(0);
+        }
+
+        .main-container.scrolled {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgb(34, 145, 0);
+            backdrop-filter: blur(1px);
+            animation: slideDown 0.4s ease forwards;
+        }
+
+        @keyframes slideDown {
+            from {
+              transform: translateY(-100%);
+            }
+            to {
+              transform: translateY(0);
+            }
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 1.5rem 2rem;
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-weight: 1000;
+            font-size: 2rem;
+            gap: 10px;
+        }
+
+        .logo .red  {
+            color: rgb(34, 145, 0);
+            text-shadow: 0 0 8px rgb(34, 145, 0);
+        }
+
+        .logo .wht  {
+            color: white;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav ul li {
+            display: inline;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 5px 15px;
+            position: relative;
+            transition: color 0.3s ease-in-out;
+        }
+
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 3px;
+            align-items: center;
+            justify-content: center;
+            margin-left: 10%;
+            background-color: var(--randomcolor);
+            transition: 0.3s linear;
+            text-shadow: 0 0 30px rgb(34, 145, 0);
+        }
+
+        nav ul li a:hover::after {
+            width: 80%;
+        }
+
+        nav ul li a:hover {
+            color: var(--randomcolor);
+        }
+
+        .container {
+            margin-top: 120px;
+            margin-bottom: 60px;
+        }
+
+        p, li {
+            font-weight: 500;
+        }
+        
+        .kop-biodata .header h1, h2, h3 {
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            line-height: 1.2;
+        }
+
+        .kop-biodata .line hr {
+            border: 1.5px solid #1f2d09;
+            
+        }
+
+        .main-data .heading {
+            margin-left: 16px;
+        }
+
+        .main-data .student-biodata {
+            margin-left: 48px;
+        }
+
+        .title .text {
+            margin-top: 30px;
+        }
+
+        .title .text h1, h2 {
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .title .no-hal {
+            margin-bottom:50px;
+            margin-left: 16px;
+        }
+
+        .title .no-hal h4 {
+            margin-bottom: 20px;
+            padding: 0;
+        }
+
+        .declaration {
+            width: 90%;
+            display: flex;
+            justify-content: center;
+            margin: 20px auto;
+        }
+
+        .declaration span {
+            background-color: yellow;
+        }
+
+        .signature {
+            line-height: 70px;
+            text-align: right;
+            margin: 20px
+        }
+
+        .lampiran p {
+            margin-left: 16px;
+        }
+
+        .lampiran li {
+            margin-left: 48px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="main-container">
+            <div class="nav">
+                <div class="logo">
+                    <p class="red">Surya's</p>
+                    <p class="wht">Multi Page Website</p>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">Biodata</a></li>
+                        <li><a href="table.html">Table</a></li>
+                        <li><a href="./portfolio/index.html">Multimedia</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <script>
+        const navbar = document.querySelector(".main-container");
+      
+        window.addEventListener("load", () => {
+          navbar.classList.add("show");
+        });
+      
+        window.addEventListener("scroll", () => {
+          navbar.classList.toggle("scrolled", window.scrollY > 50);
+        });
+    </script>
+
+    <div class="container">
+        <div class="kop-biodata">
+            <div class="header">
+                <h2>PEMERINTAH PROVINSI JAWA TENGAH</h2>
+                <h2>DINAS PENDIDIKAN KOTA SURAKARTA</h2>
+                <h1>SMK NEGERI 5 SURAKARTA</h1>
+                <h3>Jalan L. U Adi Sucipto Nomor 42 Laweyan Surakarta Kode Pos : 57143</h3>
+            </div>
+    
+            <div class="line">
+                <hr>
+            </div>
+        </div>
+    
+        <div class="title">
+            <div class="text">
+                <h1>BIODATA SISWA</h1>
+                <h2>TAHUN AJARAN 2025/2026</h2>
+            </div>
+    
+            <div class="no-hal">
+                <h4>No : 449/191</h4>
+                <h4>Hal : Biodata Siswa</h4>
+            </div>
+        </div>
+    
+        <div class="main-data">
+            <div class="heading">
+               <p>Berikut adalah siswa kelas XI RPL C, dengan data sebagai berikut :</p>
+            </div>
+    
+            <div class="student-biodata">
+                <ol>
+                    <li><b>Nama Lengkap :</b><u>    RAMADITYA SURYA PUTRA</u></li>
+                    <li><b>Nama Panggilan :</b> RAMA</li>
+                    <li><b>Jenis Kelamin :</b> Laki - Laki / <s>Perempuan</s></li>
+                    <li><b>Alamat Lengkap :</b> Jl. Srimpi No. 10, Kel. Kemlayan, Kec. Serengan, Kota Surakarta, Jawa Tengah 57151</li>
+                    <li><b>Tempat, Tanggal Lahir :</b> Surakarta, 30 April 2009</li>
+                    <li><b>Nomor Telepon :</b> 0838 - 5018 - 0788</li>
+                    <li><b>E-mail :</b> ramadityasuryap.3004@gmail.com</li>
+                    <li><b>Asal Sekolah :</b> SMP Negeri 10 Surakarta</li>
+                    <li><b>Nama Orang Tua / Wali :</b> B. Suryo Adji</li>
+                    <li><b>Pekerjaan Orang Tua / Wali :</b> Wirausaha</li>
+                    <li><b>Alamat Orang Tua / Wali :</b> Jl. Srimpi No. 10, Kel. Kemlayan, Kec. Serengan, Kota Surakarta, Jawa Tengah 57151</li>
+                    <li><b>Nomor Telepon Orang Tua / Wali :</b> 0838 - 2069 - 6660</li>
+                    <li><b>Anak Ke - :</b>1</li>
+                    <li><b>Jumlah Saudara :</b> - (Tunggal)</li>
+                    <li><b>Hobby :</b></li>
+                    <ol>
+                        <li>Memasak</li>
+                        <li>Belajar</li>
+                        <li>Membersihkan Rumah</li>
+                    </ol>
+                </ol>
+            </div>
+        </div>
+    
+        <div class="declaration">
+            <p>Demikian Biodata ini saya buat, untuk dipergunakan sebagimana mestinya dan 
+            <span>data - data yang saya tuliskan sudah berdasarkan keadaan aslinya yang 
+            diperkuat oleh dokumen yang saya lampirkan.</span></p>
+        </div>
+        
+        <div class="signature">
+            <p>Siswa SMKN 5 Surakarta</p>
+            <p>Ramaditya Surya Putra</p>
+        </div>
+    
+        <div class="lampiran">
+            <ol>
+                <p>Lampiran :</p>
+                    <ol>
+                        <li>Fotocopy Ijazah SMP</li>    
+                        <li>Fotocopy Akta Kelahiran</li>
+                        <li>Fotocopy Kartu Keluarga</li>
+                    </ol>
+            </ol>
+        </div>
+    </div>
+    
+</body>
+</html>

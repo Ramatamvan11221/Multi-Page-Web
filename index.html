@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>HOME</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        html {
+          font-family: "poppins";
+          scroll-behavior: smooth;
+        }
+
+        ::-webkit-scrollbar {
+          width: 0rem;
+        }
+
+        :root {
+            --primaryTextColor: #232e35; 
+            --randomcolor: rgb(34, 145, 0);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Poppins";
+            background: url(forest\ \(2\).png) no-repeat; 
+            background-size: cover;
+            z-index: -1; 
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .main-container {
+            top: 0;
+            width: 100%;
+            position: fixed;
+            background-color: rgba(0, 0, 0, 0.6);
+            z-index: 999;
+            background: transparent;
+            transform: translateY(-100%);
+        }
+
+        .main-container.show {
+            transform: translateY(0);
+        }
+
+        .main-container.scrolled {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgb(34, 145, 0);
+            backdrop-filter: blur(1px);
+            animation: slideDown 0.4s ease forwards;
+        }
+
+        @keyframes slideDown {
+            from {
+              transform: translateY(-100%);
+            }
+            to {
+              transform: translateY(0);
+            }
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 1.5rem 2rem;
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-weight: 700;
+            font-size: 2rem;
+            gap: 10px;
+        }
+
+        .logo .red  {
+            color: rgb(34, 145, 0);
+            text-shadow: 0 0 8px rgb(34, 145, 0);
+        }
+
+        .logo .wht  {
+            color: white;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav ul li {
+            display: inline;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 5px 15px;
+            position: relative;
+            transition: color 0.3s ease-in-out;
+        }
+
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 3px;
+            align-items: center;
+            justify-content: center;
+            margin-left: 10%;
+            background-color: var(--randomcolor);
+            transition: 0.3s linear;
+            text-shadow: 0 0 30px rgb(34, 145, 0);
+        }
+
+        nav ul li a:hover::after {
+            width: 80%;
+        }
+
+        nav ul li a:hover {
+            color: var(--randomcolor);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .intro-expl {
+            max-width: 1000px;
+            justify-content: center;
+            margin: 180px auto;
+        }
+
+        .intro-expl .judul {
+            font-size: xx-large;
+            color: #fff;
+            text-shadow: 0 0 10px rgb(255, 255, 255);
+            margin-bottom: 30px;
+        }
+
+        .intro-expl .expl-box {
+            min-width: 1000px;
+            background: rgba(255, 255, 255, 0.01);
+            backdrop-filter: blur(5px);          
+            border-radius: 30px;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+        }
+
+        .intro-expl .expl-box p {
+            color: #FFF;
+            z-index: 999;
+            font-size: 20px;
+            text-align: justify;
+        }
+
+        .footer-container .icons-wrapper {
+            display: flex;
+            max-width: 400px;
+            margin: auto;
+            margin-top: 20px;
+            margin-bottom: 70px;
+        }
+
+        .footer-container .icons-wrapper .footer-icons {
+            padding: 8px 15px;
+            background-color: rgb(34, 145, 0);
+            border-radius: 50%;
+            text-align: center;
+            font-size: 22px;
+            margin: 0 auto 10px auto;
+            transition: all 0.4s ease;
+        }
+
+        .footer-container .icons-wrapper .footer-icons a {
+            color: #ffffff;
+            transition: all 0.4s ease;
+
+        }
+
+        .footer-container .icons-wrapper .footer-icons:hover {
+            background-color: #fff; 
+            transition: all 0.4s ease;
+            transform: scale(1.1);
+            box-shadow: 0 1px 20px rgb(255, 255, 255, 1);
+            text-shadow: 0 0 8px rgb(34, 145, 0);
+        }
+
+        .footer-container .icons-wrapper .footer-icons:hover a {
+            color: rgb(34, 145, 0);
+        }
+
+        .footer-container footer {
+            background: rgba(255, 255, 255, 0.01);
+            backdrop-filter: blur(5px);        
+        }
+
+        .footer-container footer p {
+            padding: 20px;
+            text-align: center;
+            color: #FFF;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="main-container">
+            <div class="nav">
+                <div class="logo">
+                    <img src="logo.png" alt="">
+                    <p class="red">Surya's</p>
+                    <p class="wht">Multi Page Website</p>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="biodata.html">Biodata</a></li>
+                        <li><a href="table.html">Table</a></li>
+                        <li><a href="./portfolio/index.html">Multimedia</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <script>
+        const navbar = document.querySelector(".main-container");
+      
+        window.addEventListener("load", () => {
+          navbar.classList.add("show");
+        });
+      
+        window.addEventListener("scroll", () => {
+          navbar.classList.toggle("scrolled", window.scrollY > 50);
+        });
+      </script>
+
+    <div class="intro-expl">
+        <div class="judul">
+            <h1><span class="auto-type"></span></h1>
+        </div>
+
+        <div class="expl-box">
+            <p>
+                Selamat datang di websiteku. Coba klik menu di atas, maka kamu akan membuka halaman yang berbeda. Website ini memiliki beberapa halaman utama yaitu Home, Table, Biodata, dan Multimedia. Semua link di atas adalah local exter link yang saling terhubung. Pada bagian Multimedia terdapat beberapa konten tambahan, yaitu tentang saya, riwayat pendidikan di SMKN 5 Surakarta, koleksi lagu, video musik, serta kontak yang bisa dihubungi. Untuk bisa mengakses halaman lain, kita harus membuat beberapa file HTML terpisah yang saling terhubung melalui menu navigasi ini.
+            </p>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed(".auto-type", {
+            strings: ["Selamat Datang", "Welcome", "Willkommen", "Bienvenue", "Welkom", "Bienvenido", "Bem-vindo", "Bienvenidos", "Dobro pozhalovat’", "ようこそ", "환영합니다", "欢迎", ],
+            typeSpeed: 150,
+            backSpeed: 150,
+            loop: true
+        });
+    </script>
+
+<div class="footer-container">
+    <div class="icons-wrapper">
+        <div class="footer-icons">
+            <a href="https://www.instagram.com/ramaditya_surya_putra/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <div class="footer-icons">
+            <a href="https://open.spotify.com/playlist/3rAJzhK1pLgmo0b3xc1Ncb?si=322eb4452a824600" target="_blank"><i class="fa-brands fa-spotify"></i></a>
+        </div>
+        <div class="footer-icons">
+            <a href="https://id.pinterest.com/GeorgiusSurya_/" target="_blank"><i class="fa-brands fa-pinterest"></i></a>
+        </div>
+        <div class="footer-icons">
+            <a href="https://www.threads.net/@ramaditya_surya_putra" target="_blank"><i class="fa-brands fa-threads"></i></a>
+        </div>
+        <div class="footer-icons">
+            <a href="https://id.quora.com/profile/Ramaditya-Surya-Putra" target="_blank"><i class="fa-brands fa-quora"></i></a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Ramaditya Surya Putra. All rights reserved.</p>
+    </footer>
+      
+</div>
+    
+</body>
+</html>
